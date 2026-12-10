@@ -9,7 +9,6 @@
       .pink { fill: #ffc2d9; }
     }
   </style>
-  <!-- One 11.175s loop: line 1 types, then line 2, one letter every 0.0375s; 7 cursor blinks; restart. -->
   <defs>
     <clipPath id="r1"><rect x="0" y="0" width="0" height="56">
       <animate attributeName="width" calcMode="discrete" dur="11.175s" repeatCount="indefinite" values="0;28;52;76;100;124;148;172;196;220;244;268;292;316;340;368" keyTimes="0;0.03579;0.03915;0.04251;0.04586;0.04922;0.05257;0.05593;0.05928;0.06264;0.066;0.06935;0.07271;0.07606;0.07942;0.08277" />
