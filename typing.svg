@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 691 130" width="691" height="130" role="img" aria-label="hi, Vedaa here. this koi grows with every contribution I make, and so do I :)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 691 100" width="691" height="100" role="img" aria-label="hi, Vedaa here. this koi grows with every contribution I make, and so do I :)">
   <style>
     .t { font: bold 40px ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace; fill: #1f2328; }
     .s { font: 18px ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace; fill: #59636e; }
     .pink { fill: #f48fb1; }
-    .arrow { fill: none; stroke: #f48fb1; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
     @media (prefers-color-scheme: dark) {
       .t { fill: #e6edf3; }
       .s { fill: #9198a1; }
       .pink { fill: #ffc2d9; }
-      .arrow { stroke: #ffc2d9; }
     }
   </style>
-  <!-- One 11.175s loop: line 1 types, then line 2, one letter every 0.0375s; the arrow appears; 7 cursor blinks; restart. -->
+  <!-- One 11.175s loop: line 1 types, then line 2, one letter every 0.0375s; 7 cursor blinks; restart. -->
   <defs>
     <clipPath id="r1"><rect x="0" y="0" width="0" height="56">
       <animate attributeName="width" calcMode="discrete" dur="11.175s" repeatCount="indefinite" values="0;28;52;76;100;124;148;172;196;220;244;268;292;316;340;368" keyTimes="0;0.03579;0.03915;0.04251;0.04586;0.04922;0.05257;0.05593;0.05928;0.06264;0.066;0.06935;0.07271;0.07606;0.07942;0.08277" />
@@ -30,10 +28,4 @@
     <animate attributeName="x" calcMode="discrete" dur="11.175s" repeatCount="indefinite" values="6;17;28;39;50;61;72;83;94;105;116;127;138;149;160;171;182;193;204;215;226;237;248;259;270;281;292;303;314;325;336;347;358;369;380;391;402;413;424;435;446;457;468;479;490;501;512;523;534;545;556;567;578;589;600;611;622;633;644;655;666;677" keyTimes="0;0.12304;0.1264;0.12975;0.13311;0.13647;0.13982;0.14318;0.14653;0.14989;0.15324;0.1566;0.15996;0.16331;0.16667;0.17002;0.17338;0.17673;0.18009;0.18345;0.1868;0.19016;0.19351;0.19687;0.20022;0.20358;0.20694;0.21029;0.21365;0.217;0.22036;0.22371;0.22707;0.23043;0.23378;0.23714;0.24049;0.24385;0.2472;0.25056;0.25391;0.25727;0.26063;0.26398;0.26734;0.27069;0.27405;0.2774;0.28076;0.28412;0.28747;0.29083;0.29418;0.29754;0.30089;0.30425;0.30761;0.31096;0.31432;0.31767;0.32103;0.32438" />
     <animate attributeName="opacity" calcMode="discrete" dur="11.175s" repeatCount="indefinite" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" keyTimes="0;0.12304;0.3736;0.41834;0.46309;0.50783;0.55257;0.59732;0.64206;0.6868;0.73154;0.77629;0.82103;0.86577;0.91051;0.95526" />
   </rect>
-  <g opacity="0">
-    <animate attributeName="opacity" calcMode="discrete" dur="11.175s" repeatCount="indefinite" values="0;1" keyTimes="0;0.34228" />
-    <path class="arrow" d="M 75.5 98 V 118 M 68.5 111 L 75.5 118 L 82.5 111">
-      <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" values="0 0;0 5;0 0" />
-    </path>
-  </g>
 </svg>
